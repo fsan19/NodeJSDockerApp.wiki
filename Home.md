@@ -1,4 +1,4 @@
-Welcome to the NodeJSDockerApp wiki!
+Welcome to the NodeJSDockerApp wiki! - See the Tutorial Page to see how to follow along
 
 # Mission
 As a Developer, I want to be able to create end to end solutions, an important part of that is bringing bringing an application into Production (Also known as Deploying)
