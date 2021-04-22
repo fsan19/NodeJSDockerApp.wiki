@@ -45,7 +45,7 @@ Lifecycle scripts included in project_name@1.0.0:
     echo "Error: no test specified" && exit 1
 ```
 
-As can be seen, this is a script which was in the package.json generated. The default script included is test, so a new script needs to be specified to actually start the server. The command to start the server is `node index.js` (This means the node engine runs index.js file containing the server logic). Open the package.json file and add this key value to scripts. 
+As can be seen, this is a script which was in the package.json generated. The default script included is test (which doesnt actually do anything either!), so a new script needs to be specified to actually start the server. The command to start the server is `node index.js` (This means the node engine runs index.js file containing the server logic). Open the package.json file and add this key value to scripts. 
 
 This is what the package.json looks like now
 ```
@@ -65,6 +65,22 @@ This is what the package.json looks like now
   }
 }
 ``` 
+Now open you index.js file and paste the following code
+```
+const http = require('http');
 
+const hostname = '127.0.0.1';
+const port = 3000;
 
+const server = http.createServer((req, res) => {
+  res.statusCode = 200;
+  res.setHeader('Content-Type', 'text/plain');
+  res.end('Hello World');
+});
+
+server.listen(port, hostname, () => {
+  console.log(`Server running at http://${hostname}:${port}/`);
+});
+```
+Then go ahead and run `npm start`
 
