@@ -82,5 +82,8 @@ server.listen(port, hostname, () => {
   console.log(`Server running at http://${hostname}:${port}/`);
 });
 ```
-Then go ahead and run `npm start`
+## Boilerplate Code Explained
+The code above starts a Node JS server on your device localhost(127.0.0.1) listening to requests on port 3000. 
+
+Go ahead and run `npm start` to start the server
 
